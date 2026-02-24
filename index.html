@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Board</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="glass-container">
+        <header>
+            <h1>Community Board</h1>
+            <p class="subtitle">Shared thoughts, instantly.</p>
+        </header>
+
+        <div class="input-section">
+            <textarea id="post-input" placeholder="Share your thoughts..."></textarea>
+            <button id="submit-btn" onclick="savePost()">
+                <span id="btn-text">Publish</span>
+            </button>
+        </div>
+
+        <div id="posts-container">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
